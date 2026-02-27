@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo do Dia - Ofertas Exclusivas para Grupo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <span class="header-badge">✨ OFERTA EXCLUSIVA PARA GRUPO</span>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <!-- Icon -->
+                <div class="icon-wrapper">
+                    <div class="discount-icon">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="20" y="20" width="60" height="60" rx="5" fill="#FFD700" stroke="#000" stroke-width="2"/>
+                            <circle cx="35" cy="35" r="4" fill="#000"/>
+                            <circle cx="65" cy="65" r="4" fill="#000"/>
+                            <text x="50" y="58" font-size="28" font-weight="bold" text-anchor="middle" fill="#000">%</text>
+                        </svg>
+                    </div>
+                    <div class="pulse-ring"></div>
+                </div>
+
+                <!-- Main Title -->
+                <h1 class="main-title">PROMO DO DIA</h1>
+                
+                <!-- Subtitle -->
+                <p class="subtitle">As melhores promoções e cupons de desconto antes de todo mundo!</p>
+
+                <!-- CTA Button -->
+                <button class="cta-button" id="ctaButton">
+                    <span class="btn-text">ENTRAR AGORA</span>
+                    <span class="btn-arrow">→</span>
+                </button>
+
+                <!-- Urgency Badges -->
+                <div class="urgency-section">
+                    <div class="urgency-badge">
+                        <span class="badge-icon">🔥</span>
+                        <div class="badge-content">
+                            <p class="badge-label">Vagas Limitadas</p>
+                            <p class="badge-value" id="spotsCount">12 VAGAS</p>
+                        </div>
+                    </div>
+                    <div class="urgency-badge">
+                        <span class="badge-icon">⏰</span>
+                        <div class="badge-content">
+                            <p class="badge-label">Finalizando em</p>
+                            <p class="badge-value" id="countdown">12:34:56</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Social Proof -->
+                <div class="social-proof">
+                    <div class="members-info">
+                        <div class="member-avatars">
+                            <div class="avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%)"></div>
+                            <div class="avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"></div>
+                            <div class="avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"></div>
+                            <div class="avatar" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)"></div>
+                            <div class="avatar more">+100K</div>
+                        </div>
+                        <div class="members-text">
+                            <p><strong>100.000+</strong> membros já economizando</p>
+                            <p class="members-benefit">Você pode ser o próximo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="trust-section">
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <p>Totalmente Grátis</p>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <p>Sem Compromisso</p>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <p>Ofertas Diárias</p>
+                    </div>
+                    <div class="trust-item">
+                        <span class="trust-icon">✓</span>
+                        <p>Comunidade Ativa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section">
+            <h2>Por que entrar agora?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Economizar Diário</h3>
+                    <p>Acesso exclusivo a ofertas antes de qualquer um</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Comunidade Forte</h3>
+                    <p>Conecte-se com milhares de pessoas economizando</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎁</div>
+                    <h3>Brindes Exclusivos</h3>
+                    <p>Sorteios e presentes apenas para membros</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3>Cupons Premium</h3>
+                    <p>Descontos que chegam a 70% nas melhores lojas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secondary CTA -->
+        <section class="secondary-cta">
+            <h2>O que você está esperando?</h2>
+            <p>Cada minuto que passa, mais pessoas entram e ganham acesso às melhores ofertas</p>
+            <button class="cta-button secondary" id="secondaryCtaButton">
+                <span class="btn-text">QUERO ENTRAR NO GRUPO</span>
+                <span class="btn-arrow">→</span>
+            </button>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <h2>Parabéns! 🎉</h2>
+                <p>Você será redirecionado para a comunidade exclusiva</p>
+                <div class="modal-loading">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Promo do Dia. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
